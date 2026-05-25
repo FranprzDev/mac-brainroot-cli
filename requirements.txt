@@ -1,0 +1,4 @@
+# Core deps for gesture-based scrolling (Python 3.10+ recommended)
+opencv-python>=4.10,<5
+mediapipe>=0.10.14,<0.11
+pynput>=1.7.7,<2

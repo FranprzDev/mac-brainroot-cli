@@ -1,0 +1,36 @@
+[2026-05-22T02:28:55] [daemon] starting gesture worker (camera_index=0, max_index=6, debug=True, diagnose=False, preview_only=False)
+[2026-05-22T02:28:55] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index 0 --max-camera-index 6 --cooldown 1.2 --debug --preview-bounds 749,516,635,341
+[2026-05-22T02:28:57] [daemon] gesture worker exited early with code 2
+[2026-05-22T02:28:57] gesture stderr: [camera] using index=0 backend=CAP_AVFOUNDATION
+Could not load MediaPipe FaceMesh API from this installation.
+Tip: run `uv sync` and verify mediapipe is installed correctly.
+[2026-05-22T02:33:24] [daemon] starting gesture worker (camera_index=0, max_index=6, debug=True, diagnose=False, preview_only=False)
+[2026-05-22T02:33:24] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index 0 --max-camera-index 6 --cooldown 1.2 --debug --preview-bounds 749,516,635,341
+[2026-05-22T02:33:46] [daemon] starting gesture worker (camera_index=0, max_index=6, debug=True, diagnose=False, preview_only=False)
+[2026-05-22T02:33:46] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index 0 --max-camera-index 6 --cooldown 1.2 --debug --preview-bounds 749,516,635,341
+[2026-05-22T02:34:15] [daemon] starting gesture worker (camera_index=0, max_index=6, debug=True, diagnose=False, preview_only=False)
+[2026-05-22T02:34:15] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index 0 --max-camera-index 6 --cooldown 1.2 --debug --preview-bounds 749,516,635,341
+[2026-05-22T02:40:23] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:40:23] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --preview-bounds 749,516,635,341
+[2026-05-22T02:42:55] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:42:55] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --preview-bounds 749,516,635,341
+[2026-05-22T02:43:36] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:43:36] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --preview-bounds 749,516,635,341
+[2026-05-22T02:50:20] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:50:20] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --preview-bounds 749,475,635,382
+[2026-05-22T02:53:29] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:53:29] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --preview-bounds 749,475,635,382
+[2026-05-22T02:56:57] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T02:56:57] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 749,475,635,382
+[2026-05-22T03:00:01] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T03:00:01] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 749,475,635,382
+[2026-05-22T03:03:35] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T03:03:35] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 749,475,635,382
+[2026-05-22T03:08:04] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T03:08:04] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 745,426,645,381
+[2026-05-22T03:15:53] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T03:15:53] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 745,426,645,381
+[2026-05-22T13:31:13] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-22T13:31:13] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 745,426,645,381
+[2026-05-23T05:52:07] [daemon] starting gesture worker (camera_index=-1, max_index=6, debug=False, diagnose=False, preview_only=False)
+[2026-05-23T05:52:07] gesture cmd: /Users/franciscoperez/Desktop/tiktok-view-camera/.venv/bin/python3 /Users/franciscoperez/Desktop/tiktok-view-camera/scripts/gesture_scroll.py --camera-index -1 --max-camera-index 6 --cooldown 1.2 --fist-move-threshold 0.02 --open-palm-fingers 4 --preview-bounds 745,426,645,381

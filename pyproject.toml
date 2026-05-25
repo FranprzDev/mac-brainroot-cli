@@ -1,0 +1,13 @@
+[project]
+name = "tiktok-view-camera"
+version = "0.1.0"
+description = "TikTok focus + gesture scroll while codex/claude runs"
+requires-python = ">=3.10"
+dependencies = [
+  "opencv-python>=4.10,<5",
+  "mediapipe==0.10.14",
+  "pynput>=1.7.7,<2",
+]
+
+[tool.uv]
+package = false
