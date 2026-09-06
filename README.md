@@ -1,29 +1,36 @@
-# tiktok-view-camera
+# mac-brainroot-cli
 
-Layout 3-panel para macOS:
-- Verde: TikTok (izquierda grande)
-- Azul: terminal activa (`codex`/`claude`) arriba derecha
-- Amarillo: preview de cámara abajo derecha
+macOS companion for vibe-coding sessions: one command sets up a 3-panel workspace — TikTok for focus, your terminal agent, and a camera preview with gesture scroll.
 
-## Uso
+## Layout
+
+- 🟩 Left (large): TikTok
+- 🟦 Top right: your terminal (`codex` or `claude`)
+- 🟨 Bottom right: camera preview with hand-gesture scroll (MediaPipe + OpenCV)
+
+## Use
 
 ```bash
 tiktok-now --codex
 tiktok-now --claude
 ```
 
-Con ese comando:
-1. Se aplica layout automático de 3 paneles.
-2. Se abre TikTok en panel verde.
-3. La terminal invocante queda en panel azul.
-4. Se abre preview de cámara en panel amarillo y gestos activos.
+That applies the window layout, opens TikTok, keeps your invoking terminal in place, and starts the camera daemon with gestures.
 
-## Flags útiles
+Helpers live in `scripts/`: focus daemons, AppleScript window tiling, gesture scroll, and `setup_vibe_workspace.sh` for first-time setup.
+
+## Requirements
+
+- macOS
+- Python 3.10+
+- A terminal agent (`codex` or `claude`)
 
 ```bash
-tiktok-now --codex --camera-index 1
-tiktok-now --codex --cooldown 1.5
-tiktok-now --codex --gesture-debug
-tiktok-now --codex --no-camera-preview
-tiktok-now --codex --no-gestures
+pip install -r requirements.txt
 ```
+
+## How it works
+
+`scripts/tiktok_now.py` orchestrates everything: AppleScript moves windows into the 3-panel grid, `focus_daemon.py` keeps TikTok focused while the agent works, and `gesture_scroll.py` maps hand gestures to scrolling so you never touch the mouse.
+
+Session logs go to `logs/`. The vibe-coding PRD is in `prd-vibe-coding.md`.
